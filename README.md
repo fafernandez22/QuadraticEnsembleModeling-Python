@@ -5,7 +5,7 @@ Python implementations of six ensemble regression methods proposed in two papers
 1. Pérez-Rodríguez, J., Fernández-Navarro, F., & Ashley, T. (2023). Estimating ensemble weights for bagging regressors based on the mean–variance portfolio framework. *Expert Systems with Applications*, 229, 120462. [DOI](https://doi.org/10.1016/j.eswa.2023.120462)
 2. Durán-Rosal, A. M., Ashley, T., Pérez-Rodríguez, J., & Fernández-Navarro, F. (2025). Global and Diverse Ensemble model for regression. *Neurocomputing*, 647, 130520. [DOI](https://doi.org/10.1016/j.neucom.2025.130520)
 
-The repository includes the proposed aggregation methods only. Bootstrap sampling and standard base regressors are supporting components; the comparison ensembles reported in the papers are not implemented. This is a new, AI-assisted Python reimplementation prepared in December 2026 from the published formulations, not the original experimental software.
+The repository includes the proposed aggregation methods only. Bootstrap sampling and standard base regressors are supporting components; the comparison ensembles reported in the papers are not implemented. This is a new Python reimplementation prepared in December 2026 from the published formulations, not the original experimental software.
 
 ## Methods
 
