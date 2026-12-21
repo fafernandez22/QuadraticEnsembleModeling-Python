@@ -1,0 +1,8 @@
+PASS EMVNSC: 5 outer refits, 320 held-out predictions, independent active-face optimum, metrics and summary
+PASS EDMVNSC: 5 outer refits, 320 held-out predictions, independent active-face optimum, metrics and summary
+PASS EUMV: 5 outer refits, 320 held-out predictions, independent active-face optimum, metrics and summary
+PASS EUDMV: 5 outer refits, 320 held-out predictions, independent active-face optimum, metrics and summary
+PASS GDEM-NC: 5 outer refits, 320 held-out predictions, independent active-face optimum, metrics and summary
+PASS GDEM-SPC: 5 outer refits, 320 held-out predictions, independent active-face optimum, metrics and summary
+Max relative direct objective difference=2.53e-15, max absolute weight difference=8.84e-12, max absolute prediction reconstruction error=2.13e-14
+PASS: independently regenerated single data set; all outer rows covered once per repetition; bootstrap and weight-validation rows mutually isolated and held-out test excluded.

@@ -1,0 +1,14 @@
+[build-system]
+requires = ["setuptools>=77"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "pystacking-methods"
+version = "1.0.0"
+description = "Six regression ensemble weight estimators from ESWA (2023) and Neurocomputing (2025)"
+requires-python = ">=3.12"
+dependencies = ["numpy>=2.0", "scipy>=1.13", "scikit-learn>=1.5"]
+license = "MIT"
+
+[tool.setuptools.packages.find]
+include = ["pystacking*"]

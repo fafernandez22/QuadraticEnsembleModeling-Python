@@ -1,0 +1,18 @@
+test_analytical_signed_weights (tests.test_methods.MethodsTest.test_analytical_signed_weights) ... ok
+test_bootstrap_no_leakage (tests.test_methods.MethodsTest.test_bootstrap_no_leakage) ... ok
+test_defaults (tests.test_methods.MethodsTest.test_defaults) ... ok
+test_diversification_limit (tests.test_methods.MethodsTest.test_diversification_limit) ... ok
+test_end_to_end_and_reproducibility (tests.test_methods.MethodsTest.test_end_to_end_and_reproducibility) ... ok
+test_expanded_polynomials (tests.test_methods.MethodsTest.test_expanded_polynomials) ... ok
+test_failed_refit_preserves_model (tests.test_methods.MethodsTest.test_failed_refit_preserves_model) ... ok
+test_flat_simplex (tests.test_methods.MethodsTest.test_flat_simplex) ... ok
+test_independent_face_enumeration (tests.test_methods.MethodsTest.test_independent_face_enumeration) ... ok
+test_invalid_parameters (tests.test_methods.MethodsTest.test_invalid_parameters) ... ok
+test_nc_linear_endpoint (tests.test_methods.MethodsTest.test_nc_linear_endpoint) ... ok
+test_nearly_identical_learners (tests.test_methods.MethodsTest.test_nearly_identical_learners) ... ok
+test_singular_signed_rejected (tests.test_methods.MethodsTest.test_singular_signed_rejected) ... ok
+
+----------------------------------------------------------------------
+Ran 13 tests in 3.818s
+
+OK

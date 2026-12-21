@@ -1,0 +1,4 @@
+Verified 30 outer fits; all test rows covered once per method/repetition.
+Maximum relative scalar-objective gap vs. exhaustive face enumeration: 9.122e-15
+Maximum absolute reconstructed prediction difference: 0.000e+00
+All saved metrics and summaries independently recomputed.

@@ -1,0 +1,7 @@
+Python 3.12.16
+NumPy 2.3.5
+SciPy 1.17.0
+scikit-learn 1.8.0
+threadpoolctl 3.6.0
+joblib 1.5.3
+Verified with OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1.

@@ -1,0 +1,5 @@
+PASS fold 1: all six nested model selections match (all candidate losses reconstructed)
+PASS fold 2: all six nested model selections match (all candidate losses reconstructed)
+PASS fold 3: all six nested model selections match (all candidate losses reconstructed)
+PASS fold 4: all six nested model selections match (all candidate losses reconstructed)
+PASS fold 5: all six nested model selections match (all candidate losses reconstructed)
